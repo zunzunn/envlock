@@ -1,0 +1,2 @@
+[console_scripts]
+envlock = envlock.main:app

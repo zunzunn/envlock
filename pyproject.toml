@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envlock"
+version = "0.1.0"
+description = "CLI tool for .env schema locks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer[all]>=0.9",
+  "PyYAML>=6.0",
+  "cryptography>=41.0",
+  "rich>=13.0",
+]
+
+[project.scripts]
+envlock = "envlock.main:app"
+
+[tool.setuptools.packages.find]
+include = ["envlock*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

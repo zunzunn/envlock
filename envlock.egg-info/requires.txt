@@ -1,0 +1,4 @@
+typer[all]>=0.9
+PyYAML>=6.0
+cryptography>=41.0
+rich>=13.0

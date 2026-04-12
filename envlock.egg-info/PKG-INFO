@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: envlock
+Version: 0.1.0
+Summary: CLI tool for .env schema locks
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: typer[all]>=0.9
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: cryptography>=41.0
+Requires-Dist: rich>=13.0
+
+# envlock
+
+`envlock` is a Python CLI for defining and validating shared `.env` schemas.
+
+## Install
+
+```bash
+pip install -e .
+```
+
+## Commands
+
+```bash
+envlock init
+envlock check
+envlock generate
+envlock encrypt
+envlock decrypt
+```
+
