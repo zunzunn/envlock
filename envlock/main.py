@@ -75,7 +75,8 @@ def check() -> None:
         elif validate_type(value, expected):
             table.add_row(key, "[green]✓ OK[/green]", f"Valid {expected} value")
         else:
-            table.add_row(key, "[yellow]! WARNING[/yellow]", f"Expected type {expected}, got {value!r}")
+            errors += 1
+            table.add_row(key, "[red]✗ ERROR[/red]", f"Expected type {expected}; value hidden")
     console.print(table)
     if errors:
         raise typer.Exit(code=1)
